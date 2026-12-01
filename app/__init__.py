@@ -1,0 +1,1 @@
+"""Study Podcasts application."""

@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "browser": "Chromium headless; desktop and 390px mobile emulation",
+  "audio": "synthetic PCM test tone substituted for TTS",
+  "checks": [
+    "login",
+    "script generation",
+    "render rejoin after refresh",
+    "single output revision",
+    "MP3 playback",
+    "native repeat boundary",
+    "back/save retains audio",
+    "reload restores result",
+    "mobile no horizontal overflow",
+    "logout clears visible notes",
+    "second account cannot access library/download"
+  ],
+  "page_errors": [],
+  "physical_iPhone_tested": false
+}
